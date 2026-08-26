@@ -1,0 +1,15 @@
+# Credentials and remote-access files
+*.pem
+*.ppk
+*.rdp
+.env
+.env.*
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# PowerShell transcripts and temporary output
+*.log
+*.tmp
