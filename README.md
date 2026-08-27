@@ -208,6 +208,6 @@ Set-Location C:\NorthstarLab\scripts
 
 ## Cost and cleanup
 
-The EC2 instances were stopped between work sessions to control compute charges. After the final validation and evidence capture, the remaining resources were left stopped pending repository backup. EBS volumes and other retained resources can continue to incur charges and should be deleted after the backup is confirmed.
+After final validation and evidence capture, the EC2 instances, EBS volumes, CloudWatch alarms, SNS topic, temporary IAM role, and custom VPC resources were deleted to prevent ongoing charges.
 
 > This environment used fictional users and a non-production domain. It was created solely as a controlled learning and portfolio project.
